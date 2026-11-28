@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T07:05:02+00:00",
+ "updated": "2026-11-28T14:26:31+00:00",
  "source": "Flintshire County Council (ModernGov)",
  "wards": {
   "argoednewbrighton": {
@@ -460,7 +460,7 @@
    "councillors": [
     {
      "name": "Ted Palmer",
-     "party": "Labour",
+     "party": "Labour and Co-operative Party",
      "posts": "Cabinet Member for Highways, Assets and Public Protection / Armed Forces Champion",
      "email": "ted.palmer@flintshire.gov.uk",
      "photo": "https://committeemeetings.flintshire.gov.uk/UserData/1/5/4/Info00002451/smallpic.jpg",
@@ -597,12 +597,12 @@
    "ward": "Mold: Broncoed",
    "councillors": [
     {
-     "name": "Vacancy",
-     "party": "Labour",
-     "posts": "Vacancy - there will be a by-election in due course.  For any queries relating to the Mold Broncoed Ward, please contact Member.Services@flintshire.gov.uk",
+     "name": "Laura Murton",
+     "party": "Welsh Labour",
+     "posts": "",
      "email": "",
      "photo": "https://committeemeetings.flintshire.gov.uk/mgimages/missingsmallmug.gif",
-     "url": "https://committeemeetings.flintshire.gov.uk/mgUserInfo.aspx?UID=3299"
+     "url": "https://committeemeetings.flintshire.gov.uk/mgUserInfo.aspx?UID=3470"
     }
    ]
   },
