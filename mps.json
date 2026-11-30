@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T07:06:08+00:00",
+ "updated": "2026-11-30T07:06:04+00:00",
  "source": "UK Parliament Members API and Commons Votes API",
  "seats": {
   "W07000082": {
@@ -23,45 +23,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/1383/contact",
    "votes": {
-    "voted": 599,
-    "of": 646,
+    "voted": 606,
+    "of": 653,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Government Amendment to Opposition day debate on Rosebank oil field",
-     "date": "2026-11-18",
-     "vote": "Aye",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2490"
-    },
-    {
-     "title": "Opposition Day: Rosebank oilfield: Opposition motion",
-     "date": "2026-11-18",
+     "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
+     "date": "2026-11-25",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2489"
+     "url": "https://votes.parliament.uk/votes/commons/division/2498"
     },
     {
-     "title": "Opposition day: UK-EU relations",
-     "date": "2026-11-18",
+     "title": "Cyber Security and Resilience (Network and Information Systems): Amendment (a) to Lords Amendment 33 ",
+     "date": "2026-11-24",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2488"
+     "url": "https://votes.parliament.uk/votes/commons/division/2497"
     },
     {
-     "title": "Draft Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on  Compensation) (Consequential Amendments) Regulations 2026",
-     "date": "2026-11-18",
+     "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Motion to disagree with Lords Amendment 108",
+     "date": "2026-11-24",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2487"
+     "url": "https://votes.parliament.uk/votes/commons/division/2496"
     },
     {
-     "title": "Immigration and Asylum Bill: Third Reading",
-     "date": "2026-11-17",
+     "title": "Armed Forces Bill: Motion to disagree with Lords Amendments 11 and 25 and to propose amendments to the words so restored to the Bill",
+     "date": "2026-11-24",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2486"
+     "url": "https://votes.parliament.uk/votes/commons/division/2495"
+    },
+    {
+     "title": "Armed Forces Bill: Motion to disagree with Lords Amendment 2",
+     "date": "2026-11-24",
+     "vote": "Aye",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2494"
     }
    ]
   },
@@ -80,45 +80,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/5181/contact",
    "votes": {
-    "voted": 555,
-    "of": 646,
+    "voted": 562,
+    "of": 653,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Government Amendment to Opposition day debate on Rosebank oil field",
-     "date": "2026-11-18",
-     "vote": "Aye",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2490"
-    },
-    {
-     "title": "Opposition Day: Rosebank oilfield: Opposition motion",
-     "date": "2026-11-18",
+     "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
+     "date": "2026-11-25",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2489"
+     "url": "https://votes.parliament.uk/votes/commons/division/2498"
     },
     {
-     "title": "Opposition day: UK-EU relations",
-     "date": "2026-11-18",
+     "title": "Cyber Security and Resilience (Network and Information Systems): Amendment (a) to Lords Amendment 33 ",
+     "date": "2026-11-24",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2488"
+     "url": "https://votes.parliament.uk/votes/commons/division/2497"
     },
     {
-     "title": "Draft Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on  Compensation) (Consequential Amendments) Regulations 2026",
-     "date": "2026-11-18",
+     "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Motion to disagree with Lords Amendment 108",
+     "date": "2026-11-24",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2487"
+     "url": "https://votes.parliament.uk/votes/commons/division/2496"
     },
     {
-     "title": "Immigration and Asylum Bill: Third Reading",
-     "date": "2026-11-17",
+     "title": "Armed Forces Bill: Motion to disagree with Lords Amendments 11 and 25 and to propose amendments to the words so restored to the Bill",
+     "date": "2026-11-24",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2486"
+     "url": "https://votes.parliament.uk/votes/commons/division/2495"
+    },
+    {
+     "title": "Armed Forces Bill: Motion to disagree with Lords Amendment 2",
+     "date": "2026-11-24",
+     "vote": "Aye",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2494"
     }
    ]
   }
