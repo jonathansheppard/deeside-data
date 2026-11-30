@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:15:01+00:00",
+ "updated": "2026-11-30T19:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -23,7 +23,7 @@
    "key": "hygiene",
    "label": "Food outlets rated 5",
    "value": "88%",
-   "context": "1,079 of 1,233 rated places in Flintshire; 19 are rated 2 or below",
+   "context": "1,084 of 1,236 rated places in Flintshire; 18 are rated 2 or below",
    "date": "30 November 2026",
    "source": "Food Standards Agency",
    "link": "https://hygiene.deeside.com/"
@@ -32,7 +32,7 @@
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
    "value": "149.7p",
-   "context": "At Asda Queensferry. UK average 156.0p",
+   "context": "At Asda Queensferry. UK average 155.7p",
    "date": "30 November 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
