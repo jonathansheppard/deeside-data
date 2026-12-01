@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:15:01+00:00",
+ "updated": "2026-12-01T07:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -14,8 +14,8 @@
    "key": "planning",
    "label": "Planning applications approved",
    "value": "92%",
-   "context": "168 approved and 15 refused in the last 90 days, from 335 applications",
-   "date": "30 November 2026",
+   "context": "169 approved and 14 refused in the last 90 days, from 338 applications",
+   "date": "1 December 2026",
    "source": "Flintshire County Council planning register",
    "link": "https://planning.deeside.com/"
   },
@@ -24,16 +24,16 @@
    "label": "Food outlets rated 5",
    "value": "88%",
    "context": "1,084 of 1,236 rated places in Flintshire; 18 are rated 2 or below",
-   "date": "30 November 2026",
+   "date": "1 December 2026",
    "source": "Food Standards Agency",
    "link": "https://hygiene.deeside.com/"
   },
   {
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
-   "value": "149.7p",
-   "context": "At Asda Queensferry. UK average 155.7p",
-   "date": "30 November 2026",
+   "value": "148.9p",
+   "context": "At Mfg Morrisons Saltney. UK average 155.4p",
+   "date": "1 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
   },
