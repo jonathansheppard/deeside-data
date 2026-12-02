@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:15:01+00:00",
+ "updated": "2026-12-02T07:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -14,8 +14,8 @@
    "key": "planning",
    "label": "Planning applications approved",
    "value": "92%",
-   "context": "169 approved and 14 refused in the last 90 days, from 338 applications",
-   "date": "1 December 2026",
+   "context": "166 approved and 14 refused in the last 90 days, from 329 applications",
+   "date": "2 December 2026",
    "source": "Flintshire County Council planning register",
    "link": "https://planning.deeside.com/"
   },
@@ -32,8 +32,8 @@
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
    "value": "147.7p",
-   "context": "At Asda Queensferry. UK average 154.9p",
-   "date": "1 December 2026",
+   "context": "At Asda Queensferry. UK average 154.8p",
+   "date": "2 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
   },
