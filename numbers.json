@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:15:01+00:00",
+ "updated": "2026-12-02T13:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -31,8 +31,8 @@
   {
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
-   "value": "147.7p",
-   "context": "At Asda Queensferry. UK average 154.8p",
+   "value": "147.2p",
+   "context": "At Rhydymwyn Service Station. UK average 154.5p",
    "date": "2 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
@@ -51,7 +51,7 @@
    "label": "Borderlands trains on time",
    "value": "67%",
    "context": "Wrexham to Bidston trains within 3 minutes of time over the last 7 days; 7 of 267 cancelled",
-   "date": "30 November 2026",
+   "date": "1 December 2026",
    "source": "National Rail performance data",
    "link": "https://www.deeside.com/wrexham-bidston-line/"
   },
