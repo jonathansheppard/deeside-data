@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:15:01+00:00",
+ "updated": "2026-12-03T19:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -32,7 +32,7 @@
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
    "value": "147.2p",
-   "context": "At Rhydymwyn Service Station. UK average 153.9p",
+   "context": "At Rhydymwyn Service Station. UK average 153.8p",
    "date": "3 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
