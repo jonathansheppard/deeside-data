@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:15:01+00:00",
+ "updated": "2026-12-05T13:15:00+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -32,7 +32,7 @@
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
    "value": "145.9p",
-   "context": "At Mfg Morrisons Saltney. UK average 153.2p",
+   "context": "At Mfg Morrisons Saltney. UK average 153.1p",
    "date": "5 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
@@ -50,8 +50,8 @@
    "key": "trains",
    "label": "Borderlands trains on time",
    "value": "62%",
-   "context": "Wrexham to Bidston trains within 3 minutes of time over the last 7 days; 29 of 267 cancelled",
-   "date": "3 December 2026",
+   "context": "Wrexham to Bidston trains within 3 minutes of time over the last 7 days; 31 of 267 cancelled",
+   "date": "4 December 2026",
    "source": "National Rail performance data",
    "link": "https://www.deeside.com/wrexham-bidston-line/"
   },
