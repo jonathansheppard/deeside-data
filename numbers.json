@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:15:01+00:00",
+ "updated": "2026-12-07T19:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -32,7 +32,7 @@
    "key": "fuel",
    "label": "Cheapest unleaded in Flintshire",
    "value": "145.7p",
-   "context": "At Mfg Morrisons Saltney. UK average 152.7p",
+   "context": "At Mfg Morrisons Saltney. UK average 152.4p",
    "date": "7 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
