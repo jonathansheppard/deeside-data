@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:06:04+00:00",
+ "updated": "2026-12-07T07:06:03+00:00",
  "source": "UK Parliament Members API and Commons Votes API",
  "seats": {
   "W07000082": {
@@ -23,45 +23,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/1383/contact",
    "votes": {
-    "voted": 606,
-    "of": 653,
+    "voted": 620,
+    "of": 670,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
-     "date": "2026-11-25",
+     "title": "Opposition day: Maternity services",
+     "date": "2026-12-02",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2498"
+     "url": "https://votes.parliament.uk/votes/commons/division/2515"
     },
     {
-     "title": "Cyber Security and Resilience (Network and Information Systems): Amendment (a) to Lords Amendment 33 ",
-     "date": "2026-11-24",
+     "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+     "date": "2026-12-02",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2497"
+     "url": "https://votes.parliament.uk/votes/commons/division/2514"
     },
     {
-     "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Motion to disagree with Lords Amendment 108",
-     "date": "2026-11-24",
-     "vote": "Aye",
+     "title": "Finance Bill Committee: New Clause 24",
+     "date": "2026-12-01",
+     "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2496"
+     "url": "https://votes.parliament.uk/votes/commons/division/2511"
     },
     {
-     "title": "Armed Forces Bill: Motion to disagree with Lords Amendments 11 and 25 and to propose amendments to the words so restored to the Bill",
-     "date": "2026-11-24",
-     "vote": "Aye",
+     "title": "Finance Bill Committee: Amendment 8",
+     "date": "2026-12-01",
+     "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2495"
+     "url": "https://votes.parliament.uk/votes/commons/division/2510"
     },
     {
-     "title": "Armed Forces Bill: Motion to disagree with Lords Amendment 2",
-     "date": "2026-11-24",
-     "vote": "Aye",
+     "title": "Finance Bill Committee: Amendment 13",
+     "date": "2026-12-01",
+     "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2494"
+     "url": "https://votes.parliament.uk/votes/commons/division/2509"
     }
    ]
   },
@@ -80,45 +80,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/5181/contact",
    "votes": {
-    "voted": 562,
-    "of": 653,
+    "voted": 578,
+    "of": 670,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Opposition day: Restoration and renewal of the Palace of Westminster",
-     "date": "2026-11-25",
+     "title": "Energy Independence Bill: Second Reading",
+     "date": "2026-12-03",
+     "vote": "Aye",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2517"
+    },
+    {
+     "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+     "date": "2026-12-03",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2498"
+     "url": "https://votes.parliament.uk/votes/commons/division/2516"
     },
     {
-     "title": "Cyber Security and Resilience (Network and Information Systems): Amendment (a) to Lords Amendment 33 ",
-     "date": "2026-11-24",
+     "title": "Opposition day: Maternity services",
+     "date": "2026-12-02",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2497"
+     "url": "https://votes.parliament.uk/votes/commons/division/2515"
     },
     {
-     "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Motion to disagree with Lords Amendment 108",
-     "date": "2026-11-24",
-     "vote": "Aye",
+     "title": "Opposition day: UK-EU cooperation and Income Tax policy",
+     "date": "2026-12-02",
+     "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2496"
+     "url": "https://votes.parliament.uk/votes/commons/division/2514"
     },
     {
-     "title": "Armed Forces Bill: Motion to disagree with Lords Amendments 11 and 25 and to propose amendments to the words so restored to the Bill",
-     "date": "2026-11-24",
-     "vote": "Aye",
+     "title": "Finance Bill Committee: New Clause 24",
+     "date": "2026-12-01",
+     "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2495"
-    },
-    {
-     "title": "Armed Forces Bill: Motion to disagree with Lords Amendment 2",
-     "date": "2026-11-24",
-     "vote": "Aye",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2494"
+     "url": "https://votes.parliament.uk/votes/commons/division/2511"
     }
    ]
   }
