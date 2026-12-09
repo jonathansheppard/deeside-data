@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T07:08:35+00:00",
+ "updated": "2026-12-09T07:08:46+00:00",
  "source": "Senedd Record of Proceedings (Plenary), Seventh Senedd",
- "sittings": 37,
+ "sittings": 38,
  "first": "2026-05-12",
- "last": "2026-12-02",
+ "last": "2026-12-08",
  "ranked_of": 95,
  "westminster_to_senedd": {
   "W07000082": "Fflint Wrecsam",
@@ -22,7 +22,7 @@
      "contributions": 60,
      "words": 9962,
      "sittings": 25,
-     "rank": 33,
+     "rank": 34,
      "latest": [
       {
        "date": "2026-12-02",
@@ -50,20 +50,20 @@
     "email": "Nigel.Williams-AS@senedd.cymru",
     "phone": "0300 200 6364",
     "activity": {
-     "contributions": 34,
-     "words": 6209,
-     "sittings": 20,
-     "rank": 66,
+     "contributions": 36,
+     "words": 6360,
+     "sittings": 21,
+     "rank": 64,
      "latest": [
+      {
+       "date": "2026-12-08",
+       "item": "Questions to the First Minister",
+       "url": "https://record.senedd.wales/Plenary/16474#C796508"
+      },
       {
        "date": "2026-11-10",
        "item": "Questions to the Cabinet Minister for Government Effectiveness and the Constitution",
        "url": "https://record.senedd.wales/Plenary/16422#C785196"
-      },
-      {
-       "date": "2026-11-03",
-       "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16420#C782326"
       },
       {
        "date": "2026-10-20",
@@ -143,15 +143,15 @@
     "email": "Sam.Rowlands-MS@senedd.wales",
     "phone": "0300 200 7267",
     "activity": {
-     "contributions": 83,
-     "words": 23383,
-     "sittings": 31,
+     "contributions": 84,
+     "words": 23649,
+     "sittings": 32,
      "rank": 21,
      "latest": [
       {
-       "date": "2026-12-01",
+       "date": "2026-12-08",
        "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16472#C793231"
+       "url": "https://record.senedd.wales/Plenary/16474#C796511"
       },
       {
        "date": "2026-11-25",
@@ -210,7 +210,7 @@
      "contributions": 44,
      "words": 6660,
      "sittings": 17,
-     "rank": 52,
+     "rank": 53,
      "latest": [
       {
        "date": "2026-11-24",
@@ -241,7 +241,7 @@
      "contributions": 47,
      "words": 8444,
      "sittings": 19,
-     "rank": 47,
+     "rank": 48,
      "latest": [
       {
        "date": "2026-11-25",
@@ -269,11 +269,16 @@
     "email": "",
     "phone": "",
     "activity": {
-     "contributions": 46,
-     "words": 9683,
-     "sittings": 21,
-     "rank": 49,
+     "contributions": 48,
+     "words": 9877,
+     "sittings": 22,
+     "rank": 47,
      "latest": [
+      {
+       "date": "2026-12-08",
+       "item": "Questions to the First Minister",
+       "url": "https://record.senedd.wales/Plenary/16474#C796443"
+      },
       {
        "date": "2026-11-25",
        "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
@@ -283,11 +288,6 @@
        "date": "2026-11-24",
        "item": "Questions to the Counsel General",
        "url": "https://record.senedd.wales/Plenary/16426#C790058"
-      },
-      {
-       "date": "2026-11-10",
-       "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16422#C785121"
       }
      ]
     }
@@ -334,7 +334,7 @@
      "contributions": 34,
      "words": 3462,
      "sittings": 18,
-     "rank": 65,
+     "rank": 67,
      "latest": [
       {
        "date": "2026-11-24",
@@ -389,6 +389,36 @@
  },
  "feed": [
   {
+   "date": "2026-12-08",
+   "name": "Sam Rowlands",
+   "seat": "Fflint Wrecsam",
+   "party": "Welsh Conservatives",
+   "colour": "#0087DC",
+   "item": "Questions to the First Minister",
+   "snippet": "First, can I associate myself with the voice of those around the Chamber who have marked the tragic loss at the centre of this case? The pain must be felt by Ethan's loved ones still today. First Minister, you'll note…",
+   "url": "https://record.senedd.wales/Plenary/16474#C796511"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Nigel Williams",
+   "seat": "Fflint Wrecsam",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the First Minister",
+   "snippet": "You've answered part of my question, First Minister. Two-year-old Ethan Ives-Griffiths was murdered by grandparents who are now serving life in prison, and I've got personal experience for what happens when services meant to protect children fail them miserably. Flintshire’s…",
+   "url": "https://record.senedd.wales/Plenary/16474#C796508"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Tom Montgomery",
+   "seat": "Clwyd",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the First Minister",
+   "snippet": "Thank you, First Minister. In October, 72 Members across this Chamber backed my motion calling for the introduction of family drug and alcohol courts across Wales. That's no surprise, when, for every £1 invested in these courts, the taxpayer saves…",
+   "url": "https://record.senedd.wales/Plenary/16474#C796443"
+  },
+  {
    "date": "2026-12-02",
    "name": "Llyr Gruffydd",
    "seat": "Clwyd",
@@ -427,16 +457,6 @@
    "item": "Questions to the First Minister",
    "snippet": "First Minister, how fitting that my question comes ahead of today's debate on further devolution. On 24 November, you called for a new alliance to pursue further devolution. Yet in August, your Government confirmed it had not calculated the cost…",
    "url": "https://record.senedd.wales/Plenary/16472#C793259"
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Sam Rowlands",
-   "seat": "Fflint Wrecsam",
-   "party": "Welsh Conservatives",
-   "colour": "#0087DC",
-   "item": "Questions to the First Minister",
-   "snippet": "So, why should the Welsh Government have more powers when, three years after the front doors of a hospital were broken, they can't even fix them?…",
-   "url": "https://record.senedd.wales/Plenary/16472#C793231"
   },
   {
    "date": "2026-12-01",
@@ -487,26 +507,6 @@
    "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
    "snippet": "Your Government promises that renewable energy will deliver prosperity for Wales, yet reports revealed that £68 million of Welsh local government pension funds was invested in Bute Energy, despite warnings about investment risks, while substantial dividends were reportedly distributed through…",
    "url": "https://record.senedd.wales/Plenary/16427#C790550"
-  },
-  {
-   "date": "2026-11-25",
-   "name": "Tom Montgomery",
-   "seat": "Clwyd",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
-   "snippet": "But Minister, we still don't know what the agency's remit is going to be. It could be targeted or it could be far-reaching. The £20 million that you've outlined so far is just to get the industry set up, and…",
-   "url": "https://record.senedd.wales/Plenary/16427#C790503"
-  },
-  {
-   "date": "2026-11-25",
-   "name": "Louise Emery",
-   "seat": "Clwyd",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
-   "snippet": "Thank you for your answer, and I appreciate that you've already offered £250 to low-income families that are off-grid, to help those that are connected to oil. That's what we're talking about, really, isn't it—those that are not on the…",
-   "url": "https://record.senedd.wales/Plenary/16427#C790492"
   }
  ]
 }
