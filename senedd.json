@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T07:08:46+00:00",
+ "updated": "2026-12-11T07:08:46+00:00",
  "source": "Senedd Record of Proceedings (Plenary), Seventh Senedd",
- "sittings": 38,
+ "sittings": 39,
  "first": "2026-05-12",
- "last": "2026-12-08",
+ "last": "2026-12-09",
  "ranked_of": 95,
  "westminster_to_senedd": {
   "W07000082": "Fflint Wrecsam",
@@ -50,25 +50,25 @@
     "email": "Nigel.Williams-AS@senedd.cymru",
     "phone": "0300 200 6364",
     "activity": {
-     "contributions": 36,
-     "words": 6360,
-     "sittings": 21,
-     "rank": 64,
+     "contributions": 40,
+     "words": 6679,
+     "sittings": 22,
+     "rank": 60,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+       "url": "https://record.senedd.wales/Plenary/16475#C797133"
+      },
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Health and Care",
+       "url": "https://record.senedd.wales/Plenary/16475#C797128"
+      },
       {
        "date": "2026-12-08",
        "item": "Questions to the First Minister",
        "url": "https://record.senedd.wales/Plenary/16474#C796508"
-      },
-      {
-       "date": "2026-11-10",
-       "item": "Questions to the Cabinet Minister for Government Effectiveness and the Constitution",
-       "url": "https://record.senedd.wales/Plenary/16422#C785196"
-      },
-      {
-       "date": "2026-10-20",
-       "item": "Statement by the Deputy Minister for Social Care, Mental Health and Women’s Health: Update on the National Care Service Programme",
-       "url": "https://record.senedd.wales/Plenary/16317#C780058"
       }
      ]
     }
@@ -81,25 +81,25 @@
     "email": "Carrie.Harper-AS@senedd.cymru",
     "phone": "0300 200 7545",
     "activity": {
-     "contributions": 48,
-     "words": 6655,
-     "sittings": 22,
-     "rank": 46,
+     "contributions": 52,
+     "words": 6917,
+     "sittings": 23,
+     "rank": 40,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+       "url": "https://record.senedd.wales/Plenary/16475#C797119"
+      },
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Health and Care",
+       "url": "https://record.senedd.wales/Plenary/16475#C797112"
+      },
       {
        "date": "2026-12-02",
        "item": "Questions to the Deputy First Minister and Cabinet Minister for Social Justice and Equality",
        "url": "https://record.senedd.wales/Plenary/16473#C793838"
-      },
-      {
-       "date": "2026-12-01",
-       "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16472#C793229"
-      },
-      {
-       "date": "2026-11-24",
-       "item": "Questions to the Counsel General",
-       "url": "https://record.senedd.wales/Plenary/16426#C790005"
       }
      ]
     }
@@ -112,11 +112,16 @@
     "email": "Marc.Jones-AS@senedd.cymru",
     "phone": "0300 200 7465",
     "activity": {
-     "contributions": 30,
-     "words": 2857,
-     "sittings": 14,
-     "rank": 73,
+     "contributions": 32,
+     "words": 3169,
+     "sittings": 15,
+     "rank": 70,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Health and Care",
+       "url": "https://record.senedd.wales/Plenary/16475#C797122"
+      },
       {
        "date": "2026-11-04",
        "item": "Questions to the Deputy First Minister and Cabinet Minister for Social Justice and Equality",
@@ -126,11 +131,6 @@
        "date": "2026-10-20",
        "item": "Questions to the First Minister",
        "url": "https://record.senedd.wales/Plenary/16317#C779781"
-      },
-      {
-       "date": "2026-10-14",
-       "item": "90-second Statements",
-       "url": "https://record.senedd.wales/Plenary/16316#C778976"
       }
      ]
     }
@@ -174,20 +174,20 @@
     "email": "Ken.Skates-MS@senedd.wales",
     "phone": "01978 869 058",
     "activity": {
-     "contributions": 94,
-     "words": 17470,
-     "sittings": 30,
+     "contributions": 97,
+     "words": 17641,
+     "sittings": 31,
      "rank": 18,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Health and Care",
+       "url": "https://record.senedd.wales/Plenary/16475#C797076"
+      },
       {
        "date": "2026-12-01",
        "item": "Questions to the First Minister",
        "url": "https://record.senedd.wales/Plenary/16472#C793204"
-      },
-      {
-       "date": "2026-11-11",
-       "item": "Questions to the Cabinet Minister for Health and Care",
-       "url": "https://record.senedd.wales/Plenary/16423#C785644"
       },
       {
        "date": "2026-10-21",
@@ -269,11 +269,16 @@
     "email": "",
     "phone": "",
     "activity": {
-     "contributions": 48,
-     "words": 9877,
-     "sittings": 22,
-     "rank": 47,
+     "contributions": 50,
+     "words": 10011,
+     "sittings": 23,
+     "rank": 45,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+       "url": "https://record.senedd.wales/Plenary/16475#C797164"
+      },
       {
        "date": "2026-12-08",
        "item": "Questions to the First Minister",
@@ -283,11 +288,6 @@
        "date": "2026-11-25",
        "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
        "url": "https://record.senedd.wales/Plenary/16427#C790503"
-      },
-      {
-       "date": "2026-11-24",
-       "item": "Questions to the Counsel General",
-       "url": "https://record.senedd.wales/Plenary/16426#C790058"
       }
      ]
     }
@@ -331,11 +331,16 @@
     "email": "",
     "phone": "0300 200 7558",
     "activity": {
-     "contributions": 34,
-     "words": 3462,
-     "sittings": 18,
-     "rank": 67,
+     "contributions": 36,
+     "words": 3631,
+     "sittings": 19,
+     "rank": 64,
      "latest": [
+      {
+       "date": "2026-12-09",
+       "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+       "url": "https://record.senedd.wales/Plenary/16475#C797147"
+      },
       {
        "date": "2026-11-24",
        "item": "Questions to the First Minister",
@@ -345,11 +350,6 @@
        "date": "2026-11-18",
        "item": "Questions to the Cabinet Minister for Finance",
        "url": "https://record.senedd.wales/Plenary/16425#C788128"
-      },
-      {
-       "date": "2026-11-11",
-       "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
-       "url": "https://record.senedd.wales/Plenary/16423#C785799"
       }
      ]
     }
@@ -389,6 +389,86 @@
  },
  "feed": [
   {
+   "date": "2026-12-09",
+   "name": "Tom Montgomery",
+   "seat": "Clwyd",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+   "snippet": "Minister, requiring these grants is a statutory duty on local authorities, but we leave it to a postcode lottery for councils to decide what provision in terms of funding they set aside to fulfil their statutory duties, and that creates…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797164"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Becca Martin",
+   "seat": "Clwyd",
+   "party": "Plaid Cymru",
+   "colour": "#005B54",
+   "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+   "snippet": "Diolch. I recently had the opportunity to visit the Conwy and Denbighshire branch of Care and Repair Cymru. It's a wonderful charity, and it provides advice and practical support to help people remain safe, independent, and living in their own…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797147"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Nigel Williams",
+   "seat": "Fflint Wrecsam",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+   "snippet": "Cabinet Minister, according to a report in our local newspaper, The Leader , Flintshire County Council faces an estimated £220 million bill to bring its 7,354 council homes up to the revised Welsh housing quality standard. Its cabinet member for…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797133"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Nigel Williams",
+   "seat": "Fflint Wrecsam",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the Cabinet Minister for Health and Care",
+   "snippet": "6. Sut y mae Llywodraeth Cymru yn monitro gwelliannau o ran llywodraethiant ym Mwrdd Iechyd Prifysgol Betsi Cadwaladr? OQ65125…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797128"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Marc Jones",
+   "seat": "Fflint Wrecsam",
+   "party": "Plaid Cymru",
+   "colour": "#005B54",
+   "item": "Questions to the Cabinet Minister for Health and Care",
+   "snippet": "I'd like to start by thanking the Member's wife for her work in the health board and her colleagues as well, especially at this time of year when it is particularly difficult with the winter pressures that they're working under.…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797122"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Carrie Harper",
+   "seat": "Fflint Wrecsam",
+   "party": "Plaid Cymru",
+   "colour": "#005B54",
+   "item": "Questions to the Cabinet Minister for Local Government, Housing and Planning",
+   "snippet": "Diolch. Providing 20,000 new homes for those on Welsh waiting lists is one part of the solution for people facing an ever-lengthening cost-of-living crisis. Energy bills are now a major outgoing for families, and Welsh households already pay more for…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797119"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Carrie Harper",
+   "seat": "Fflint Wrecsam",
+   "party": "Plaid Cymru",
+   "colour": "#005B54",
+   "item": "Questions to the Cabinet Minister for Health and Care",
+   "snippet": "Diolch. When Nigel Farage was asked whether he would consider moving to an insurance-based healthcare system, his response was that he was open to anything. We also know that Reform's 2024 manifesto proposed 20 per cent tax relief for private…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797112"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Ken Skates",
+   "seat": "Fflint Wrecsam",
+   "party": "Welsh Labour",
+   "colour": "#E4003B",
+   "item": "Questions to the Cabinet Minister for Health and Care",
+   "snippet": "So just to be clear, it's 2028 in England, 2029 in Wales that we would expect corridor care to end. Minister, that's just not good enough. The UK Labour Minister for health instructed trusts to act within one month in…",
+   "url": "https://record.senedd.wales/Plenary/16475#C797066"
+  },
+  {
    "date": "2026-12-08",
    "name": "Sam Rowlands",
    "seat": "Fflint Wrecsam",
@@ -427,86 +507,6 @@
    "item": "Questions to the Cabinet Minister for Rural Resilience and Sustainability",
    "snippet": "Oh, doom and gloom, isn't it? It's all bad news wherever you look. You never see the light, you always see the dark. That's Reform for you: always looking for the problem, never looking for an answer. Always looking for…",
    "url": "https://record.senedd.wales/Plenary/16473#C793897"
-  },
-  {
-   "date": "2026-12-02",
-   "name": "Cristiana Emsley",
-   "seat": "Fflint Wrecsam",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the Cabinet Minister for Rural Resilience and Sustainability",
-   "snippet": "We have witnessed the shortcomings of the EU common agricultural policy, a bureaucratic, one-size-fits-all framework that too often disregarded the realities of Welsh upland farming and small family holdings. Now, this week, I asked both the First Minister and the…",
-   "url": "https://record.senedd.wales/Plenary/16473#C793891"
-  },
-  {
-   "date": "2026-12-02",
-   "name": "Carrie Harper",
-   "seat": "Fflint Wrecsam",
-   "party": "Plaid Cymru",
-   "colour": "#005B54",
-   "item": "Questions to the Deputy First Minister and Cabinet Minister for Social Justice and Equality",
-   "snippet": "Diolch yn fawr. The Trussell Trust has warned that foodbanks across Cymru are purchasing seven times as much food…",
-   "url": "https://record.senedd.wales/Plenary/16473#C793838"
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Cristiana Emsley",
-   "seat": "Fflint Wrecsam",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the First Minister",
-   "snippet": "First Minister, how fitting that my question comes ahead of today's debate on further devolution. On 24 November, you called for a new alliance to pursue further devolution. Yet in August, your Government confirmed it had not calculated the cost…",
-   "url": "https://record.senedd.wales/Plenary/16472#C793259"
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Carrie Harper",
-   "seat": "Fflint Wrecsam",
-   "party": "Plaid Cymru",
-   "colour": "#005B54",
-   "item": "Questions to the First Minister",
-   "snippet": "3. What steps will the Welsh Government take in response to the UK Prime Minister’s refusal to devolve further powers to Wales? OQ65078…",
-   "url": "https://record.senedd.wales/Plenary/16472#C793229"
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Darren Millar",
-   "seat": "Clwyd",
-   "party": "Welsh Conservatives",
-   "colour": "#0087DC",
-   "item": "Questions to the First Minister",
-   "snippet": "Diolch, Ddirprwy Lywydd. First Minister, last week, I travelled to Ukraine. I saw the impact of the ongoing war with Russia. I heard the missile alerts of impending attack, and I heard the explosions in Kiyv and saw damaged buildings,…",
-   "url": "https://record.senedd.wales/Plenary/16472#C793210"
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Ken Skates",
-   "seat": "Fflint Wrecsam",
-   "party": "Welsh Labour",
-   "colour": "#E4003B",
-   "item": "Questions to the First Minister",
-   "snippet": "First Minister, I'll give you credit. You are taking a different approach, along with your Ministers, and your different approach is to cut money for those most in need of Government support, as I've outlined. But I'd now like to…",
-   "url": "https://record.senedd.wales/Plenary/16472#C793204"
-  },
-  {
-   "date": "2026-11-25",
-   "name": "Sam Rowlands",
-   "seat": "Fflint Wrecsam",
-   "party": "Welsh Conservatives",
-   "colour": "#0087DC",
-   "item": "Questions to the Cabinet Minister for Education and the Welsh Language",
-   "snippet": "Thank you, Deputy Presiding Officer. And Deputy Minister, questions to you again, this time in the next tier of education, which is around higher education. Of course, there's a higher education review that you're undertaking at the moment, and that…",
-   "url": "https://record.senedd.wales/Plenary/16427#C790599"
-  },
-  {
-   "date": "2026-11-25",
-   "name": "Cristiana Emsley",
-   "seat": "Fflint Wrecsam",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the Cabinet Minister for Enterprise, Connectivity and Energy",
-   "snippet": "Your Government promises that renewable energy will deliver prosperity for Wales, yet reports revealed that £68 million of Welsh local government pension funds was invested in Bute Energy, despite warnings about investment risks, while substantial dividends were reportedly distributed through…",
-   "url": "https://record.senedd.wales/Plenary/16427#C790550"
   }
  ]
 }
