@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:06:03+00:00",
+ "updated": "2026-12-14T07:06:04+00:00",
  "source": "UK Parliament Members API and Commons Votes API",
  "seats": {
   "W07000082": {
@@ -23,45 +23,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/1383/contact",
    "votes": {
-    "voted": 620,
-    "of": 670,
+    "voted": 628,
+    "of": 679,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Opposition day: Maternity services",
-     "date": "2026-12-02",
+     "title": "Opposition Day: BBC funding",
+     "date": "2026-12-09",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2515"
+     "url": "https://votes.parliament.uk/votes/commons/division/2526"
     },
     {
-     "title": "Opposition day: UK-EU cooperation and Income Tax policy",
-     "date": "2026-12-02",
+     "title": "Opposition day: Curriculum review",
+     "date": "2026-12-09",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2514"
+     "url": "https://votes.parliament.uk/votes/commons/division/2525"
     },
     {
-     "title": "Finance Bill Committee: New Clause 24",
-     "date": "2026-12-01",
-     "vote": "No",
+     "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
+     "date": "2026-12-09",
+     "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2511"
+     "url": "https://votes.parliament.uk/votes/commons/division/2524"
     },
     {
-     "title": "Finance Bill Committee: Amendment 8",
-     "date": "2026-12-01",
-     "vote": "No",
+     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
+     "date": "2026-12-08",
+     "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2510"
+     "url": "https://votes.parliament.uk/votes/commons/division/2523"
     },
     {
-     "title": "Finance Bill Committee: Amendment 13",
-     "date": "2026-12-01",
+     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
+     "date": "2026-12-08",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2509"
+     "url": "https://votes.parliament.uk/votes/commons/division/2522"
     }
    ]
   },
@@ -80,45 +80,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/5181/contact",
    "votes": {
-    "voted": 578,
-    "of": 670,
+    "voted": 586,
+    "of": 679,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Energy Independence Bill: Second Reading",
-     "date": "2026-12-03",
+     "title": "Opposition Day: BBC funding",
+     "date": "2026-12-09",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2526"
+    },
+    {
+     "title": "Opposition day: Curriculum review",
+     "date": "2026-12-09",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2525"
+    },
+    {
+     "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
+     "date": "2026-12-09",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2517"
+     "url": "https://votes.parliament.uk/votes/commons/division/2524"
     },
     {
-     "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
-     "date": "2026-12-03",
-     "vote": "No",
+     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
+     "date": "2026-12-08",
+     "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2516"
+     "url": "https://votes.parliament.uk/votes/commons/division/2523"
     },
     {
-     "title": "Opposition day: Maternity services",
-     "date": "2026-12-02",
+     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
+     "date": "2026-12-08",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2515"
-    },
-    {
-     "title": "Opposition day: UK-EU cooperation and Income Tax policy",
-     "date": "2026-12-02",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2514"
-    },
-    {
-     "title": "Finance Bill Committee: New Clause 24",
-     "date": "2026-12-01",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2511"
+     "url": "https://votes.parliament.uk/votes/commons/division/2522"
     }
    ]
   }
