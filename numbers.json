@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:15:01+00:00",
+ "updated": "2026-12-16T07:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -13,9 +13,9 @@
   {
    "key": "planning",
    "label": "Planning applications approved",
-   "value": "92%",
-   "context": "170 approved and 14 refused in the last 90 days, from 341 applications",
-   "date": "15 December 2026",
+   "value": "93%",
+   "context": "176 approved and 14 refused in the last 90 days, from 345 applications",
+   "date": "16 December 2026",
    "source": "Flintshire County Council planning register",
    "link": "https://planning.deeside.com/"
   },
@@ -23,8 +23,8 @@
    "key": "hygiene",
    "label": "Food outlets rated 5",
    "value": "88%",
-   "context": "1,083 of 1,236 rated places in Flintshire; 18 are rated 2 or below",
-   "date": "15 December 2026",
+   "context": "1,083 of 1,237 rated places in Flintshire; 19 are rated 2 or below",
+   "date": "16 December 2026",
    "source": "Food Standards Agency",
    "link": "https://hygiene.deeside.com/"
   },
@@ -33,7 +33,7 @@
    "label": "Cheapest unleaded in Flintshire",
    "value": "143.7p",
    "context": "At Mfg Morrisons Saltney. UK average 149.1p",
-   "date": "15 December 2026",
+   "date": "16 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
   },
