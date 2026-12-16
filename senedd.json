@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T07:08:44+00:00",
+ "updated": "2026-12-16T07:08:47+00:00",
  "source": "Senedd Record of Proceedings (Plenary), Seventh Senedd",
- "sittings": 39,
+ "sittings": 40,
  "first": "2026-05-12",
- "last": "2026-12-09",
+ "last": "2026-12-15",
  "ranked_of": 95,
  "westminster_to_senedd": {
   "W07000082": "Fflint Wrecsam",
@@ -53,7 +53,7 @@
      "contributions": 40,
      "words": 6679,
      "sittings": 22,
-     "rank": 60,
+     "rank": 62,
      "latest": [
       {
        "date": "2026-12-09",
@@ -115,7 +115,7 @@
      "contributions": 32,
      "words": 3169,
      "sittings": 15,
-     "rank": 70,
+     "rank": 72,
      "latest": [
       {
        "date": "2026-12-09",
@@ -143,15 +143,15 @@
     "email": "Sam.Rowlands-MS@senedd.wales",
     "phone": "0300 200 7267",
     "activity": {
-     "contributions": 84,
-     "words": 23649,
-     "sittings": 32,
+     "contributions": 86,
+     "words": 23807,
+     "sittings": 33,
      "rank": 21,
      "latest": [
       {
-       "date": "2026-12-08",
+       "date": "2026-12-15",
        "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16474#C796511"
+       "url": "https://record.senedd.wales/Plenary/16476#C800092"
       },
       {
        "date": "2026-11-25",
@@ -174,20 +174,20 @@
     "email": "Ken.Skates-MS@senedd.wales",
     "phone": "01978 869 058",
     "activity": {
-     "contributions": 97,
-     "words": 17641,
-     "sittings": 31,
+     "contributions": 99,
+     "words": 17872,
+     "sittings": 32,
      "rank": 18,
      "latest": [
+      {
+       "date": "2026-12-15",
+       "item": "Questions to the First Minister",
+       "url": "https://record.senedd.wales/Plenary/16476#C800120"
+      },
       {
        "date": "2026-12-09",
        "item": "Questions to the Cabinet Minister for Health and Care",
        "url": "https://record.senedd.wales/Plenary/16475#C797076"
-      },
-      {
-       "date": "2026-12-01",
-       "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16472#C793204"
       },
       {
        "date": "2026-10-21",
@@ -207,15 +207,15 @@
     "email": "",
     "phone": "",
     "activity": {
-     "contributions": 44,
-     "words": 6660,
-     "sittings": 17,
-     "rank": 53,
+     "contributions": 46,
+     "words": 6828,
+     "sittings": 18,
+     "rank": 51,
      "latest": [
       {
-       "date": "2026-11-24",
+       "date": "2026-12-15",
        "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16426#C789991"
+       "url": "https://record.senedd.wales/Plenary/16476#C800231"
       },
       {
        "date": "2026-11-10",
@@ -241,7 +241,7 @@
      "contributions": 47,
      "words": 8444,
      "sittings": 19,
-     "rank": 48,
+     "rank": 49,
      "latest": [
       {
        "date": "2026-11-25",
@@ -362,15 +362,15 @@
     "email": "Darren.Millar-MS@senedd.wales",
     "phone": "0300 200 6206",
     "activity": {
-     "contributions": 105,
-     "words": 28749,
-     "sittings": 31,
+     "contributions": 107,
+     "words": 29241,
+     "sittings": 32,
      "rank": 15,
      "latest": [
       {
-       "date": "2026-12-01",
+       "date": "2026-12-15",
        "item": "Questions to the First Minister",
-       "url": "https://record.senedd.wales/Plenary/16472#C793210"
+       "url": "https://record.senedd.wales/Plenary/16476#C800137"
       },
       {
        "date": "2026-11-18",
@@ -388,6 +388,46 @@
   ]
  },
  "feed": [
+  {
+   "date": "2026-12-15",
+   "name": "Adrian Mason",
+   "seat": "Clwyd",
+   "party": "Reform UK",
+   "colour": "#12B6CF",
+   "item": "Questions to the First Minister",
+   "snippet": "Thanks, First Minister. A former north Wales hospital in Denbigh has stood empty since 1996. The council took possession in 2018, and over five years has passed since the development plans were given the go-ahead and over two years since…",
+   "url": "https://record.senedd.wales/Plenary/16476#C800231"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Darren Millar",
+   "seat": "Clwyd",
+   "party": "Welsh Conservatives",
+   "colour": "#0087DC",
+   "item": "Questions to the First Minister",
+   "snippet": "First Minister, you say that you acted immediately to try and fix the NHS. Well, I'm afraid that Wales is the sick man of Britain and your medicine for the sick man of Britain—Wales—is not working. The patient is not…",
+   "url": "https://record.senedd.wales/Plenary/16476#C800137"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Ken Skates",
+   "seat": "Fflint Wrecsam",
+   "party": "Welsh Labour",
+   "colour": "#E4003B",
+   "item": "Questions to the First Minister",
+   "snippet": "Well, I'm afraid, on transport, as in so many other areas, your party promised one thing in opposition and is now doing another thing in power—completely the opposite. This year we've seen a tale of two Plaids. The Plaid before…",
+   "url": "https://record.senedd.wales/Plenary/16476#C800120"
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Sam Rowlands",
+   "seat": "Fflint Wrecsam",
+   "party": "Welsh Conservatives",
+   "colour": "#0087DC",
+   "item": "Questions to the First Minister",
+   "snippet": "Thank you for your response, First Minister. As you rightly say, hospices provide incredible work to our communities up and down Wales, supporting not just those patients who need support directly, but, of course, families and the communities around them…",
+   "url": "https://record.senedd.wales/Plenary/16476#C800092"
+  },
   {
    "date": "2026-12-09",
    "name": "Tom Montgomery",
@@ -467,46 +507,6 @@
    "item": "Questions to the Cabinet Minister for Health and Care",
    "snippet": "So just to be clear, it's 2028 in England, 2029 in Wales that we would expect corridor care to end. Minister, that's just not good enough. The UK Labour Minister for health instructed trusts to act within one month in…",
    "url": "https://record.senedd.wales/Plenary/16475#C797066"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "Sam Rowlands",
-   "seat": "Fflint Wrecsam",
-   "party": "Welsh Conservatives",
-   "colour": "#0087DC",
-   "item": "Questions to the First Minister",
-   "snippet": "First, can I associate myself with the voice of those around the Chamber who have marked the tragic loss at the centre of this case? The pain must be felt by Ethan's loved ones still today. First Minister, you'll note…",
-   "url": "https://record.senedd.wales/Plenary/16474#C796511"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "Nigel Williams",
-   "seat": "Fflint Wrecsam",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the First Minister",
-   "snippet": "You've answered part of my question, First Minister. Two-year-old Ethan Ives-Griffiths was murdered by grandparents who are now serving life in prison, and I've got personal experience for what happens when services meant to protect children fail them miserably. Flintshire’s…",
-   "url": "https://record.senedd.wales/Plenary/16474#C796508"
-  },
-  {
-   "date": "2026-12-08",
-   "name": "Tom Montgomery",
-   "seat": "Clwyd",
-   "party": "Reform UK",
-   "colour": "#12B6CF",
-   "item": "Questions to the First Minister",
-   "snippet": "Thank you, First Minister. In October, 72 Members across this Chamber backed my motion calling for the introduction of family drug and alcohol courts across Wales. That's no surprise, when, for every £1 invested in these courts, the taxpayer saves…",
-   "url": "https://record.senedd.wales/Plenary/16474#C796443"
-  },
-  {
-   "date": "2026-12-02",
-   "name": "Llyr Gruffydd",
-   "seat": "Clwyd",
-   "party": "Plaid Cymru",
-   "colour": "#005B54",
-   "item": "Questions to the Cabinet Minister for Rural Resilience and Sustainability",
-   "snippet": "Oh, doom and gloom, isn't it? It's all bad news wherever you look. You never see the light, you always see the dark. That's Reform for you: always looking for the problem, never looking for an answer. Always looking for…",
-   "url": "https://record.senedd.wales/Plenary/16473#C793897"
   }
  ]
 }
