@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:15:01+00:00",
+ "updated": "2026-12-20T07:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -15,7 +15,7 @@
    "label": "Planning applications approved",
    "value": "92%",
    "context": "181 approved and 15 refused in the last 90 days, from 352 applications",
-   "date": "19 December 2026",
+   "date": "20 December 2026",
    "source": "Flintshire County Council planning register",
    "link": "https://planning.deeside.com/"
   },
@@ -24,7 +24,7 @@
    "label": "Food outlets rated 5",
    "value": "87%",
    "context": "1,083 of 1,238 rated places in Flintshire; 19 are rated 2 or below",
-   "date": "19 December 2026",
+   "date": "20 December 2026",
    "source": "Food Standards Agency",
    "link": "https://hygiene.deeside.com/"
   },
@@ -33,16 +33,16 @@
    "label": "Cheapest unleaded in Flintshire",
    "value": "143.7p",
    "context": "At Mfg Morrisons Saltney. UK average 148.1p",
-   "date": "19 December 2026",
+   "date": "20 December 2026",
    "source": "GOV.UK Fuel Finder scheme",
    "link": "https://www.deeside.com/fuel-price-map/"
   },
   {
    "key": "crime",
-   "label": "Crimes reported, September",
-   "value": "1,071",
-   "context": "Crimes and anti-social behaviour reported in Flintshire in September 2026, 139 more than a year earlier",
-   "date": "18 November 2026",
+   "label": "Crimes reported, October",
+   "value": "1,120",
+   "context": "Crimes and anti-social behaviour reported in Flintshire in October 2026, 100 more than a year earlier",
+   "date": "20 December 2026",
    "source": "data.police.uk",
    "link": "https://www.deeside.com/police-and-crime/"
   },
