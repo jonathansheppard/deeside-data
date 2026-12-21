@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:06:04+00:00",
+ "updated": "2026-12-21T07:06:03+00:00",
  "source": "UK Parliament Members API and Commons Votes API",
  "seats": {
   "W07000082": {
@@ -23,45 +23,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/1383/contact",
    "votes": {
-    "voted": 628,
-    "of": 679,
+    "voted": 637,
+    "of": 689,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Opposition Day: BBC funding",
-     "date": "2026-12-09",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2526"
-    },
-    {
-     "title": "Opposition day: Curriculum review",
-     "date": "2026-12-09",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2525"
-    },
-    {
-     "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
-     "date": "2026-12-09",
+     "title": "Government Amendment to Opposition day debate on Defence spending",
+     "date": "2026-12-16",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2524"
+     "url": "https://votes.parliament.uk/votes/commons/division/2537"
     },
     {
-     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
-     "date": "2026-12-08",
-     "vote": "Aye",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2523"
-    },
-    {
-     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
-     "date": "2026-12-08",
+     "title": "Opposition day: Defence spending",
+     "date": "2026-12-16",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2522"
+     "url": "https://votes.parliament.uk/votes/commons/division/2536"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 5",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2535"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 6",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2534"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: New Clause 8 ",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2533"
     }
    ]
   },
@@ -80,45 +80,45 @@
    "website": "",
    "profile": "https://members.parliament.uk/member/5181/contact",
    "votes": {
-    "voted": 586,
-    "of": 679,
+    "voted": 595,
+    "of": 689,
     "since": "2024-07-17"
    },
    "recent": [
     {
-     "title": "Opposition Day: BBC funding",
-     "date": "2026-12-09",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2526"
-    },
-    {
-     "title": "Opposition day: Curriculum review",
-     "date": "2026-12-09",
-     "vote": "No",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2525"
-    },
-    {
-     "title": "Draft Adult Social Care Negotiating Body for England Regulations 2026",
-     "date": "2026-12-09",
+     "title": "Government Amendment to Opposition day debate on Defence spending",
+     "date": "2026-12-16",
      "vote": "Aye",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2524"
+     "url": "https://votes.parliament.uk/votes/commons/division/2537"
     },
     {
-     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion)",
-     "date": "2026-12-08",
-     "vote": "Aye",
-     "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2523"
-    },
-    {
-     "title": "Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)",
-     "date": "2026-12-08",
+     "title": "Opposition day: Defence spending",
+     "date": "2026-12-16",
      "vote": "No",
      "teller": false,
-     "url": "https://votes.parliament.uk/votes/commons/division/2522"
+     "url": "https://votes.parliament.uk/votes/commons/division/2536"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 5",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2535"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 6",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2534"
+    },
+    {
+     "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: New Clause 8 ",
+     "date": "2026-12-16",
+     "vote": "No",
+     "teller": false,
+     "url": "https://votes.parliament.uk/votes/commons/division/2533"
     }
    ]
   }
