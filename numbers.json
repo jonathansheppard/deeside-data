@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:15:02+00:00",
+ "updated": "2026-12-28T13:15:01+00:00",
  "numbers": [
   {
    "key": "council_tax",
@@ -49,9 +49,9 @@
   {
    "key": "trains",
    "label": "Borderlands trains on time",
-   "value": "64%",
-   "context": "Wrexham to Bidston trains within 3 minutes of time over the last 7 days; 36 of 184 cancelled",
-   "date": "26 December 2026",
+   "value": "60%",
+   "context": "Wrexham to Bidston trains within 3 minutes of time over the last 7 days; 40 of 183 cancelled",
+   "date": "27 December 2026",
    "source": "National Rail performance data",
    "link": "https://www.deeside.com/wrexham-bidston-line/"
   },
